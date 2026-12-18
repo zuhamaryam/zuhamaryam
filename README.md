@@ -23,42 +23,46 @@ I'm a final-year Computer Science and Engineering student building with Python a
 ---
 
 ## Tech Stack
+## Tech Stack
 
-### Languages
-<img src="https://img.shields.io/badge/PYTHON-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<div align="center">
 
-### Machine Learning
-<img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/MATPLOTLIB-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black" />
-<img src="https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Languages+%7C+Machine+Learning;Frameworks+%7C+Backend+%7C+Cloud;Tools+I+Use+Every+Day" alt="Tech Stack Typing" />
 
-### Frameworks & Libraries
-<img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/FASTAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/REACT-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/NEXT-black?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/NODE.JS-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
+<br><br>
 
-### Backend & Cloud
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-<img src="https://img.shields.io/badge/DOCKER-0db7ed?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL%20SERVER-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=py,c,html,css,js&theme=dark" height="55" />
+<br>
+<sub><b>Languages</b></sub>
 
-### Tools & Platforms
-<img src="https://img.shields.io/badge/GITHUB-121011?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/GITLAB-181717?style=for-the-badge&logo=gitlab&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-<img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/BLENDER-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas,numpy&theme=dark" height="55" />
+<br>
+<sub><b>Machine Learning</b></sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=django,fastapi,react,nextjs,nodejs&theme=dark" height="55" />
+<br>
+<sub><b>Frameworks</b></sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,mysql,postgres&theme=dark" height="55" />
+<br>
+<sub><b>Backend & Cloud</b></sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=github,gitlab,vscode,blender,figma&theme=dark" height="55" />
+<br>
+<sub><b>Tools & Platforms</b></sub>
+
+</div>
+
+
+
 
 ---
 
