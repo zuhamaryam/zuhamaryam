@@ -1,6 +1,17 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=140&section=header&text=Zuha%20Maryam&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+
 <p align="center">
 <b>Computer Science Undergraduate | AI/ML Research | Python Developer | Computational Biology & Intelligent Systems</b>
 </p>
+
+<div align="center">
+<img src="https://img.shields.io/badge/AI%2FML-Research-6B0F2B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Python-Developer-6B0F2B?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Computational-Biology-6B0F2B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20To-Internships-6B0F2B?style=for-the-badge" />
+</div>
+
+<br>
 
 <table align="center">
 <tr>
@@ -45,34 +56,6 @@ Exploring the intersection of artificial intelligence, computational biology, an
 - Computational Biology & Bioinformatics
 - Spatial Omics & Gene Expression Analysis
 - Explainable and Trustworthy AI
-
----
-
-## Technical Expertise
-
-**Programming & Data**
-
-- Python, SQL
-- NumPy, Pandas, Matplotlib, Seaborn
-
-**Machine Learning & AI**
-
-- Scikit-learn, PyTorch, TensorFlow
-- Supervised Learning, Model Evaluation
-- Deep Learning, Computer Vision
-
-**Research & Computational Biology**
-
-- Bioinformatics
-- Medical Image Analysis
-- Spatial Transcriptomics
-- Explainable AI
-
-**Development & Tools**
-
-- Git, GitHub, Jupyter Notebook, Google Colab
-- Flask, FastAPI
-- HTML, CSS, JavaScript
 
 ---
 
