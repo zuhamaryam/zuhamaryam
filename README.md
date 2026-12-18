@@ -2,15 +2,15 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Zuha+Maryam;Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
+</div>
  
 ### Final-Year CSE Student | Python, Machine Learning
 
 <img src="https://komarev.com/ghpvc/?username=zuhamaryam&label=Profile%20Views&color=6B0F2B&style=flat" alt="Profile Views" />
 </div>
-
-
-
----
 
 ## About Me
 
@@ -62,9 +62,6 @@ I'm a final-year Computer Science and Engineering student building with Python a
 
 </div>
 
-
-
-
 ---
 
 ## My Skills
@@ -83,70 +80,68 @@ I'm a final-year Computer Science and Engineering student building with Python a
 
 ---
 
-## Achievements
-
-<div align="center">
-<img src="https://img.shields.io/badge/HACKATHON-WINNER-6B0F2B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI%20PROJECTS-BUILDER-6B0F2B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FINAL%20YEAR-CSE-6B0F2B?style=for-the-badge" />
-</div>
-
-<br>
+## 🏆 Achievements
 
 <table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**01. Hackathon Winner**
+### 🥇
+**Hackathon Winner**
 
 Secured first place for building an AI-powered solution under time pressure.
 
-`Teamwork` `Problem Solving` `AI`
+`Teamwork` `AI` `Problem Solving`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**02. Hackathon Streak**
+### 🔥
+**Hackathon Streak**
 
-Participated in multiple national hackathons, delivering innovative solutions consistently.
+Participated in multiple national hackathons with innovative solutions.
 
 `Innovation` `Speed` `Leadership`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**03. AI Project Builder**
+### 🤖
+**AI Project Builder**
 
-Built practical projects in Machine Learning, Deep Learning and AI agents.
+Built projects in Machine Learning, Deep Learning and AI agents.
 
 `Python` `TensorFlow` `PyTorch`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**04. Leadership & Recognition**
+### 🎤
+**Leadership & Recognition**
 
-Recognized for public speaking, team leadership and community contributions.
+Recognized for public speaking, team leadership and community work.
 
 `Speaking` `Mentoring` `Community`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**05. Final-Year CSE**
+### 🎓
+**Final-Year CSE**
 
 Specializing in Python, Machine Learning, SQL and intelligent systems.
 
 `CSE` `ML Engineer` `2026`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-**06. Open Source Learner**
+### 🚀
+**Open Source Learner**
 
 Shipping projects in public and learning through GitHub every week.
 
@@ -158,16 +153,24 @@ Shipping projects in public and learning through GitHub every week.
 
 ---
 
-## GitHub Stats
+## GitHub Status
 
 <div align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zuhamaryam&theme=tokyonight" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zuhamaryam&theme=tokyonight" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zuhamaryam&theme=tokyonight" />
+</div>
+
+<div align="center">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zuhamaryam&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zuhamaryam&theme=tokyonight" />
 </div>
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=zuhamaryam&theme=tokyonight&hide_border=true" />
 </div>
+
+## Contribution Graph
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&theme=tokyo-night&area=true&hide_border=true" />
 
 ## Contribution Graph
 
