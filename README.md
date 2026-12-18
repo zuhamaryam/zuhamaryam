@@ -10,6 +10,7 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I%27m+Zuha+Maryam;Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects" alt="Hi I'm Zuha Maryam Typing Animation" />
 </div>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 
 - Final-year CSE student
