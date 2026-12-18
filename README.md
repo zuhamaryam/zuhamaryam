@@ -50,12 +50,19 @@ I'm a final-year Computer Science and Engineering student building with Python, 
 
 ---
 
-## ⬟ My Skills - Pentagon Graph
+## My Skills
 
 <p align="center">
-<img src="https://quickchart.io/chart?c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Python%27%2C%27Machine%20Learning%27%2C%27Data%20Science%27%2C%27Deep%20Learning%27%2C%27Web%20%26%20SQL%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Zuha%20Maryam%27%2Cdata%3A%5B95%2C90%2C88%2C85%2C80%5D%2CbackgroundColor%3A%27rgba%28144%2C238%2C144%2C0.30%29%27%2CborderColor%3A%27%2390EE90%27%2CpointBackgroundColor%3A%27%2390EE90%27%2CpointBorderColor%3A%27%23fff%27%2CborderWidth%3A3%7D%5D%7D%2Coptions%3A%7Bplugins%3A%7Blegend%3A%7Blabels%3A%7Bcolor%3A%27white%27%7D%7D%7D%2Cscales%3A%7Br%3A%7BangleLines%3A%7Bcolor%3A%27rgba%28255%2C255%2C255%2C0.2%29%27%7D%2Cgrid%3A%7Bcolor%3A%27rgba%28255%2C255%2C255%2C0.2%29%27%7D%2CpointLabels%3A%7Bcolor%3A%27white%27%2Cfont%3A%7Bsize%3A14%2Cweight%3A%27bold%27%7D%7D%2Cticks%3A%7Bdisplay%3Afalse%2Cmax%3A100%2Cmin%3A0%7D%7D%7D%7D%7D&backgroundColor=0d1117&width=500&height=500" width="450" />
+  <img src="skills.png" width="550" alt="Zuha Maryam Skills Pentagon Graph">
 </p>
 
+| Skill | Level |
+|---|---|
+| Python | 95% |
+| Data Science | 90% |
+| Machine Learning | 85% |
+| Deep Learning | 80% |
+| Web & SQL | 75% |
 ---
 
 ## 🏆 Achievements
