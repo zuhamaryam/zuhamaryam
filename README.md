@@ -4,25 +4,35 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 
 
- 
-### Final-Year CSE Student | Python, Machine Learning
-
-# Hi, I'm Zuha Maryam
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C9A227&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+Data+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
 </div>
 
-## About Me
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C9A227&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+Data+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
-</div>
-I'm a final-year Computer Science and Engineering student building with Python and Machine Learning. I like turning messy problems into working software, from AI agents to intelligent systems.
+<table align="center">
+<tr>
+<td width="60%" valign="middle">
+
+### Hi, I'm Zuha Maryam
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 
 - Final-year CSE student
-- Python and Machine Learning, with a focus on AI agents and deep learning
-- Exploring SQL and backend development
-- Shipping projects in public
+- Python and Machine Learning
+- Building AI agents and intelligent systems
 - Career goal: AI/ML Engineer
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Cute Cat Coding Animation" />
+
+<br>
+<sub><b>Me coding Python at 2 AM</b></sub>
+
+</td>
+</tr>
+</table>
+
 
 ---
 
