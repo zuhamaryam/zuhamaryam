@@ -1,11 +1,5 @@
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
-
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
 </div>
 
 <table align="center">
@@ -13,7 +7,9 @@
 <td width="60%" valign="middle">
 
 ### Hi, I'm Zuha Maryam
-
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I%27m+Zuha+Maryam;Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects" alt="Hi I'm Zuha Maryam Typing Animation" />
+</div>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 
 - Final-year CSE student
