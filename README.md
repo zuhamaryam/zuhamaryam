@@ -38,7 +38,19 @@
 
 ## My Skills
 
-<p align="center"><img src="skills.png" width="550" alt="Zuha Maryam Skills Pentagon Graph" /></p>
+## My Skills
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=20&pause=1000&color=6B0F2B&center=true&vCenter=true&width=500&lines=Python+95%25;AI+Agents+90%25;Machine+Learning+85%25;Deep+Learning+80%25;Web+%26+SQL+75%25" alt="Skills Animation" />
+</div>
+
+| Skill | Graph | Level |
+| :--- | :--- | :--- |
+| **Python** | ████████████████████ | 95% |
+| **AI Agents** | ██████████████████░░ | 90% |
+| **Machine Learning** | █████████████████░░░ | 85% |
+| **Deep Learning** | ████████████████░░░░ | 80% |
+| **Web & SQL** | ███████████████░░░░░ | 75% |
 
 | Skill | Level |
 | :--- | :--- |
