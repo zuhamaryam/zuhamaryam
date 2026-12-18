@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1500&color=6B0F2B&center=true&vCenter=true&width=900&height=50&lines=Hi%2C+I%27m+Zuha+Maryam;Computer+Science+Undergraduate;AI%2FML+Research+%7C+Python+Developer;Computational+Biology+%26+Intelligent+Systems" alt="Header Animation" />
 </div>
 
 <table align="center">
