@@ -1,22 +1,8 @@
+---
+
 <div align="center">
-
-# Zuha Maryam
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1500&color=6B0F2B&center=true&vCenter=true&width=900&height=45&lines=Computer+Science+Undergraduate;AI%2FML+Research+%7C+Python+Developer;Computational+Biology+%26+Intelligent+Systems" alt="Header" />
-
-<p>
-<b>Computer Science Undergraduate | AI/ML Research | Python Developer | Computational Biology & Intelligent Systems</b>
-</p>
-
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1000&color=6B0F2B&center=true&vCenter=true&width=600&lines=RESEARCH+INTERESTS;TECHNICAL+EXPERTISE" alt="Research Animation" />
 </div>
-
----
-
-## About
-
-Computer Science undergraduate focused on artificial intelligence, machine learning, and computational biology. I build data-driven models and intelligent systems, with a particular interest in biomedical applications, spatial omics, and explainable AI.
-
----
 
 ## Research Interests
 
@@ -53,18 +39,3 @@ Exploring the intersection of artificial intelligence, computational biology, an
 - HTML, CSS, JavaScript
 
 ---
-
-## Current Focus
-
-- AI agents and intelligent automation
-- Biomedical machine learning research
-- Building reproducible datasets and models
-
----
-
-<div align="center">
-
-<a href="mailto:zuhamaryam676@gmail.com">Email</a> •
-<a href="https://github.com/zuhamaryam">GitHub</a>
-
-</div>
