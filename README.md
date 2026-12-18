@@ -1,5 +1,7 @@
-<div align="center">
 
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=C9A227&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55&descSize=18" />
+  
 # Hi, I'm Zuha Maryam
 
 ### Final-Year CSE Student | Python, Machine Learning, Data Science
