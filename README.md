@@ -6,12 +6,9 @@
 <tr>
 <td width="60%" valign="middle">
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I%27m+Zuha+Maryam;Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects" alt="Hi I'm Zuha Maryam Typing Animation" />
-</div>
-### Hi, I'm Zuha Maryam
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 
+## Hi, I'm Zuha Maryam
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
 - Final-year CSE student
 - Python and Machine Learning
 - Building AI agents and intelligent systems
@@ -88,103 +85,32 @@
 
 ---
 
-## 🏆 Achievements
+## 🏆 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁𝘀
 
-<table align="center">
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🥇
-**Hackathon Winner**
-
-Secured first place for building an AI-powered solution under time pressure.
-
-`Teamwork` `AI` `Problem Solving`
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🔥
-**Hackathon Streak**
-
-Participated in multiple national hackathons with innovative solutions.
-
-`Innovation` `Speed` `Leadership`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🤖
-**AI Project Builder**
-
-Built projects in Machine Learning, Deep Learning and AI agents.
-
-`Python` `TensorFlow` `PyTorch`
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🎤
-**Leadership & Recognition**
-
-Recognized for public speaking, team leadership and community work.
-
-`Speaking` `Mentoring` `Community`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🎓
-**Final-Year CSE**
-
-Specializing in Python, Machine Learning, SQL and intelligent systems.
-
-`CSE` `ML Engineer` `2026`
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🚀
-**Open Source Learner**
-
-Shipping projects in public and learning through GitHub every week.
-
-`GitHub` `Open Source` `Consistency`
-
-</td>
-</tr>
-</table>
-
----
-
-## GitHub Status
+| ✨ | 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁 | 𝗗𝗲𝘁𝗮𝗶𝗹𝘀 | 𝗦𝗸𝗶𝗹𝗹𝘀 |
+| :---: | :--- | :--- | :--- |
+| 🥇 | **Hackathon Winner** | Secured *first place* for an AI-powered solution | `AI` `Teamwork` |
+| 🔥 | **Hackathon Streak** | Multiple *national hackathons*, consistent delivery | `Innovation` `Speed` |
+| 🤖 | **AI Project Builder** | ML, Deep Learning and *AI agents* projects | `Python` `PyTorch` |
+| 🎤 | **Leadership** | Public speaking, team leadership, community | `Speaking` `Mentoring` |
+| 🎓 | **Final-Year CSE** | Python, Machine Learning, SQL specialist | `CSE` `ML Engineer` |
+| 🚀 | **Open Source** | Shipping projects in public every week | `GitHub` `Consistency` |
 
 <div align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zuhamaryam&theme=tokyonight" />
+<sub><i>𝒪𝓅𝑒𝓃 𝓉𝑜 𝒜𝐼/𝑀𝐿 𝒾𝓃𝓉𝑒𝓇𝓃𝓈𝒽𝒾𝓅𝓈, 𝒽𝒶𝒸𝓀𝒶𝓉𝒽𝑜𝓃𝓈 𝒶𝓃𝒹 𝒸𝑜𝓁𝓁𝒶𝒷𝑜𝓇𝒶𝓉𝒾𝑜𝓃𝓈</i></sub>
 </div>
 
-<div align="center">
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zuhamaryam&theme=tokyonight" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zuhamaryam&theme=tokyonight" />
-</div>
+## 📊 GitHub Stats
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=zuhamaryam&theme=tokyonight&hide_border=true" />
 </div>
 
-## Contribution Graph
+## 📈 Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&theme=tokyo-night&area=true&hide_border=true" />
-
-## Contribution Graph
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&bg_color=0d1117&color=FFFFFF&line=6B0F2B&point=FFFFFF&area=true&hide_border=true" />
-
----
+<div align="center">
+<img width="100%" src="https://ghchart.rshah.org/6B0F2B/zuhamaryam" alt="Zuha Maryam Contribution Graph" />
+</div>
 
 ## Let's Connect
 
