@@ -8,7 +8,7 @@
 
 
 ## Hi, I'm Zuha Maryam
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&vCenter=true&width=450&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+ML+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
+
 - Final-year CSE student
 - Python and Machine Learning
 - Building AI agents and intelligent systems
@@ -87,14 +87,14 @@
 
 ## 🏆 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁𝘀
 
-| ✨ | 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁 | 𝗗𝗲𝘁𝗮𝗶𝗹𝘀 | 𝗦𝗸𝗶𝗹𝗹𝘀 |
+| 🌟 | 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁 | 𝗗𝗲𝘁𝗮𝗶𝗹𝘀 | 𝗦𝗸𝗶𝗹𝗹𝘀 |
 | :---: | :--- | :--- | :--- |
-| 🥇 | **Hackathon Winner** | Secured *first place* for an AI-powered solution | `AI` `Teamwork` |
-| 🔥 | **Hackathon Streak** | Multiple *national hackathons*, consistent delivery | `Innovation` `Speed` |
-| 🤖 | **AI Project Builder** | ML, Deep Learning and *AI agents* projects | `Python` `PyTorch` |
-| 🎤 | **Leadership** | Public speaking, team leadership, community | `Speaking` `Mentoring` |
-| 🎓 | **Final-Year CSE** | Python, Machine Learning, SQL specialist | `CSE` `ML Engineer` |
-| 🚀 | **Open Source** | Shipping projects in public every week | `GitHub` `Consistency` |
+| 👑 | **Hackathon Winner** | Secured *first place* for an AI-powered solution | `AI` `Teamwork` |
+| ⚡ | **Hackathon Streak** | Multiple *national hackathons*, consistent delivery | `Innovation` `Speed` |
+| 🧠 | **AI Project Builder** | ML, Deep Learning and *AI agents* projects | `Python` `PyTorch` |
+| 🌸 | **Leadership** | Public speaking, team leadership, community | `Speaking` `Mentoring` |
+| 📚 | **Final-Year CSE** | Python, Machine Learning, SQL specialist | `CSE` `ML Engineer` |
+| 💻 | **Open Source** | Shipping projects in public every week | `GitHub` `Consistency` |
 
 <div align="center">
 <sub><i>𝒪𝓅𝑒𝓃 𝓉𝑜 𝒜𝐼/𝑀𝐿 𝒾𝓃𝓉𝑒𝓇𝓃𝓈𝒽𝒾𝓅𝓈, 𝒽𝒶𝒸𝓀𝒶𝓉𝒽𝑜𝓃𝓈 𝒶𝓃𝒹 𝒸𝑜𝓁𝓁𝒶𝒷𝑜𝓇𝒶𝓉𝒾𝑜𝓃𝓈</i></sub>
@@ -106,10 +106,18 @@
 <img src="https://streak-stats.demolab.com/?user=zuhamaryam&theme=tokyonight&hide_border=true" />
 </div>
 
-## 📈 Contribution Graph
+## 📈 𝗖𝗼𝗻𝘁𝗿𝗶𝗯𝘂𝘁𝗶𝗼𝗻 𝗚𝗿𝗮𝗽𝗵
 
 <div align="center">
-<img width="100%" src="https://ghchart.rshah.org/6B0F2B/zuhamaryam" alt="Zuha Maryam Contribution Graph" />
+<img width="100%" src="https://ghchart.rshah.org/6B0F2B/zuhamaryam" alt="Real Time Contribution Graph" />
+</div>
+
+<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&theme=tokyo-night&area=true&hide_border=true&custom_title=Zuha%20Maryam%20Real%20Time%20Activity" alt="Real Time Activity Graph" />
+</div>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=zuhamaryam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ## Let's Connect
