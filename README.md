@@ -1,6 +1,6 @@
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1500&color=6B0F2B&center=true&vCenter=true&width=900&height=50&lines=Hi%2C+I%27m+Zuha+Maryam;Computer+Science+Undergraduate;AI%2FML+Research+%7C+Python+Developer;Computational+Biology+%26+Intelligent+Systems" alt="Header Animation" />
-</div>
+<p align="center">
+<b>Computer Science Undergraduate | AI/ML Research | Python Developer | Computational Biology & Intelligent Systems</b>
+</p>
 
 <table align="center">
 <tr>
