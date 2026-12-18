@@ -1,8 +1,11 @@
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=180&section=header&text=Zuha%20Maryam&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning&descAlignY=55&descSize=18" />
   
 # Hi, I'm Zuha Maryam
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C9A227&center=true&vCenter=true&width=600&lines=Final-Year+CSE+Student;Python+%7C+Machine+Learning+Engineer;Building+AI+Agents+and+Data+Projects;Open+to+Internships+and+Hackathons" alt="Typing SVG" />
+</div>
 
 ### Final-Year CSE Student | Python, Machine Learning, Data Science
 
@@ -91,19 +94,25 @@ I'm a final-year Computer Science and Engineering student building with Python, 
 | **Final-Year CSE** | Specializing in Python, Data Science, SQL and intelligent systems |
 
 ---
-
-## GitHub Stats
+<div align="center">
+<img src="https://raw.githubusercontent.com/zuhamaryam/zuhamaryam/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+</div>
+#GitHub status
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=zuhamaryam&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuhamaryam&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
 <div align="center">
-
-![Stats](https://github-readme-stats.shion.dev/api?username=zuhamaryam&theme=dark&hide_border=false)
-![Streak](https://streak-stats.demolab.com/?user=zuhamaryam&theme=dark&hide_border=false)
-![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=zuhamaryam&theme=dark&hide_border=false&layout=compact)
-
+<img src="https://streak-stats.demolab.com/?user=zuhamaryam&theme=tokyonight&hide_border=true" />
 </div>
 
 ## Contribution Graph
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=zuhamaryam&theme=tokyonight&no-frame=true&row=1&column=6" />
+</div>
 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&bg_color=0d1117&color=C9A227&line=C9A227&point=ffffff&area=true&hide_border=true" />
 ![Graph](https://github-readme-activity-graph.vercel.app/graph?username=zuhamaryam&theme=github-compact&bg_color=0d1117&color=C9A227&line=C9A227&point=ffffff&hide_border=true)
 
 ---
@@ -114,7 +123,7 @@ I'm a final-year Computer Science and Engineering student building with Python, 
 [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ZUHAMARYAM676@GMAIL.COM)
 [![GitHub](https://img.shields.io/badge/GITHUB-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zuhamaryam)
 [![Mastodon](https://img.shields.io/badge/MASTODON-2B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@zuhamaryam)
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=120&section=footer" />
 <div align="center">
   <b>Open to AI/ML internships, hackathons and collaborations</b>
 </div>
